@@ -19,6 +19,7 @@
 - **Day 4（2026-12-19）**：把重複的程式包成函式 — def、參數與預設值、return、函式呼叫函式（`day-04/practice_functions.py`）
 - **Day 5（2026-12-20）**：把一週裝進串列 — list、索引、append、len / sum / max / min / sorted（`day-05/practice_lists.py`）
 - **Day 6（2026-12-21）**：用名字找一週的練習 — dict、鍵值配對、.get()、.keys() / .values() / .items()（`day-06/practice_dicts.py`）
+- **Day 7（2026-12-22）**：把練習紀錄存成檔案 — open()、with、檔案讀寫、.strip() / .split()、解 Day 6 小挑戰 days_on_goal（`day-07/practice_file.py`）
 
 ## 怎麼跑
 
@@ -30,7 +31,7 @@ python3 day-01/hello_furball.py
 
 ## 怎麼上傳到 GitHub
 
-1. 在 GitHub 新建一個空的 repo，例如 `coding-portfolio`
+1. 在 GitHub 新建一個空的 repo，名字是 `coding-portfolio-`（Snow0224/coding-portfolio-，公開；建的時候名字後面多了一個 `-`，之後可以在 GitHub 設定裡改名）
 2. 在這個資料夾裡執行：
 
 ```bash
@@ -38,7 +39,7 @@ git init
 git add .
 git commit -m "Day 1: Python 基礎與 Furball 問候程式"
 git branch -M main
-git remote add origin https://github.com/你的帳號/coding-portfolio.git
+git remote add origin https://github.com/Snow0224/coding-portfolio-.git
 git push -u origin main
 ```
 
