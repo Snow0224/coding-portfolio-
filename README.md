@@ -21,6 +21,7 @@
 - **Day 6（2026-12-21）**：用名字找一週的練習 — dict、鍵值配對、.get()、.keys() / .values() / .items()（`day-06/practice_dicts.py`）
 - **Day 7（2026-12-22）**：把練習紀錄存成檔案 — open()、with、檔案讀寫、.strip() / .split()、解 Day 6 小挑戰 days_on_goal（`day-07/practice_file.py`）
 - **Day 8（2026-12-23）**：練習計時器 — time 模組、time.time() 量時間、time.sleep() 倒數、"a" 附加模式、解 Day 7 小挑戰 add_day（`day-08/practice_timer.py`）
+- **Day 9（2026-12-24）**：練習紀錄查看器 — datetime 印今天日期、字串乘法畫長條圖、tuple 一次回傳兩個答案、解 Day 8 小挑戰 sessions_on_goal（`day-09/practice_report.py`）
 
 ## 怎麼跑
 
