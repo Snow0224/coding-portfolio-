@@ -23,6 +23,7 @@
 - **Day 8（2026-12-23）**：練習計時器 — time 模組、time.time() 量時間、time.sleep() 倒數、"a" 附加模式、解 Day 7 小挑戰 add_day（`day-08/practice_timer.py`）
 - **Day 9（2026-12-24）**：練習紀錄查看器 — datetime 印今天日期、字串乘法畫長條圖、tuple 一次回傳兩個答案、解 Day 8 小挑戰 sessions_on_goal（`day-09/practice_report.py`）
 - **Day 10（2026-12-25）**：練習紀錄新增器 — date.fromisoformat() 把日期字串讀回日期、timedelta 算連續練習天數、解 Day 9 小挑戰 add_session（`day-10/practice_logger.py`）
+- **Day 11（2026-12-26）**：練習小幫手選單 — while True 選單迴圈、break 離開、if / elif 分派選項，把 Day 8～10 的功能收進一支程式（`day-11/practice_menu.py`）
 
 ## 怎麼跑
 
